@@ -1,0 +1,12 @@
+{
+  "name": "Weather Widget",
+  "description": "A simple weather widget that displays current weather conditions using a weather API",
+  "version": "1.0.0",
+  "author": "Widget Community",
+  "permissions": {
+    "allow_http": true,
+    "allow_filesystem": false,
+    "allow_network": false
+  },
+  "tags": ["weather", "api", "utility"]
+}

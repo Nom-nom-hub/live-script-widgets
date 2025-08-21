@@ -1,0 +1,27 @@
+{
+  "name": "live-script-widgets",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.1",
+    "framework7": "^8.3.4",
+    "framework7-react": "^8.3.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "vite": "^7.1.3"
+  },
+  "dependencies": {
+    "interactjs": "^1.10.27"
+  }
+}
